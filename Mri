@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <title>گزارش MRI - مرکز تصویربرداری گرمسار</title>
+    <style>
+        body {
+            font-family: 'B Nazanin', 'B Mitra', Tahoma, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 20px;
+            background-color: #f9f9f9;
+            color: #000;
+        }
+        .letterhead {
+            text-align: center;
+            margin-bottom: 30px;
+            border-bottom: 2px solid #000;
+            padding-bottom: 20px;
+        }
+        .stamp {
+            text-align: center;
+            border: 2px dotted #000;
+            padding: 15px;
+            margin: 30px auto;
+            width: 70%;
+            background-color: #fff;
+        }
+        .report {
+            background-color: #fff;
+            padding: 30px;
+            border: 1px solid #ddd;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            margin: 20px auto;
+            max-width: 900px;
+        }
+        .important {
+            font-weight: bold;
+            font-size: 1.1em;
+            color: #d00;
+        }
+        .normal {
+            font-size: 0.95em;
+            color: #333;
+        }
+        h1, h2, h3 {
+            text-align: center;
+        }
+        @media print {
+            body {
+                background-color: #fff;
+                padding: 0;
+            }
+            .report {
+                box-shadow: none;
+                border: none;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- سربرگ -->
+    <div class="letterhead">
+        <h1>تصویربرداری پزشکی</h1>
+        <h2>گرمبســـار</h2>
+        <p>Garmsar Medical Imaging Center</p>
+    </div>
+
+    <!-- گزارش MRI -->
+    <div class="report">
+        <h2>“1.5 TESLA MRI, 8 CHANNEL COIL</h2>
+        <h3>STUDY OF LUMBAR SPINE -GD</h3>
+        <p>“SUPER CONDUCTIVE MRI”</p>
+        <p>TECHNIQUE: Multi planar MRI with different pulse sequences were done.</p>
+
+        <h3>Findings:</h3>
+        <p class="normal">Normal disc height and signal intensity at all levels are seen.</p>
+        <p class="normal">Conus medullaris and cauda-equina rootlets are intact.</p>
+        <p class="normal">Vertebral bodies and their posterior elements show normal shape, height and signal pattern.</p>
+        
+        <p class="important">MILD CENTRAL CANAL STENOSIS IS NOTED AT L4-L5 LEVEL, LIKELY DUE TO MINOR DISC BULGE.</p>
+        
+        <p class="normal">Neural foramina appear normal.</p>
+        <p class="normal">Para spinal muscles are grossly normal.</p>
+
+        <p>Conc: essentially normal study apart from mentioned canal stenosis.</p>
+
+        <p class="important">SPLENOMEGALY IS SEEN AND CAUSING MASS EFFECT ON LEFT KIDNEY, CORRELATION WITH SONOGRAPHY IS RECOMMENDED.</p>
+    </div>
+
+    <!-- مهر پزشک -->
+    <div class="stamp">
+        <h3>دکتر تهدیدی</h3>
+        <p>متخصص رادیولوژی</p>
+        <p>MRI - CT - سونوگرافی</p>
+        <p>عضو هیئت علمی دانشگاه</p>
+        <hr>
+        <p>تلفن: ۰۲۳-۳۲۲۲۲۰۲۰ | موبایل: ۰۹۱۲۳۴۵۶۷۸۹</p>
+        <p>Email: radiology@yahoo.com</p>
+        <p>کد نظام پزشکی: ۱۲۳۴۵</p>
+    </div>
+
+</body>
+</html>
